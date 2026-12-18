@@ -1,0 +1,239 @@
+{
+  "items": [
+    {
+      "uid": "767",
+      "external_identifiers": [
+        {
+          "type": "OSM",
+          "value": "https://www.openstreetmap.org/way/1074596576"
+        },
+        {
+          "type": "OSM",
+          "value": "https://www.openstreetmap.org/way/372822340"
+        },
+        {
+          "type": "DHID",
+          "value": "de:08215:1551"
+        }
+      ],
+      "has_lighting": true,
+      "has_fee": false,
+      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08215:1551/0ad50cfa-571a-4709-be34-cc8e22d1a157.jpg"
+    },
+    {
+      "uid": "636",
+      "external_identifiers": [
+        {
+          "type": "OSM",
+          "value": "https://www.openstreetmap.org/way/39166640"
+        },
+        {
+          "type": "DHID",
+          "value": "de:08216:32227"
+        }
+      ],
+      "has_lighting": false,
+      "has_fee": false,
+      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08216:32227/f91c63c9-c3a5-4c13-84f1-58e597a85a41.jpg"
+    },
+    {
+      "uid": "635",
+      "park_and_ride_type": [
+        "YES"
+      ],
+      "external_identifiers": [
+        {
+          "type": "OSM",
+          "value": "https://www.openstreetmap.org/way/1418030335"
+        },
+        {
+          "type": "OSM",
+          "value": "https://www.openstreetmap.org/way/1418029943"
+        },
+        {
+          "type": "DHID",
+          "value": "de:08216:32227"
+        }
+      ],
+      "has_lighting": false,
+      "is_covered": false,
+      "has_fee": false,
+      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08216:32227/12bc96c9-dc65-43c5-9471-cb4f6c283a42.jpg",
+      "photo_url_new (copy)": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08216:32227/a48c2423-238c-4c5f-961f-ff361de0bc10.jpg"
+    },
+    {
+      "uid": "659",
+      "external_identifiers": [
+        {
+          "type": "OSM",
+          "value": "https://www.openstreetmap.org/way/1383979882"
+        },
+        {
+          "type": "DHID",
+          "value": "de:08215:1841"
+        }
+      ],
+      "has_lighting": true,
+      "has_fee": false,
+      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08215:1841/048454f6-33f3-472b-abd9-50e91a520335.jpg"
+    },
+    {
+      "uid": "678",
+      "park_and_ride_type": [
+        "YES"
+      ],
+      "external_identifiers": [
+        {
+          "type": "OSM",
+          "value": "https://www.openstreetmap.org/node/11637444019"
+        },
+        {
+          "type": "DHID",
+          "value": "de:08215:1841"
+        }
+      ],
+      "has_lighting": true,
+      "has_fee": true,
+      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08215:1841/4dcd17e7-ad50-4d7d-9c99-74780f0b4610.jpg"
+    },
+    {
+      "uid": "682",
+      "park_and_ride_type": [
+        "YES"
+      ],
+      "external_identifiers": [
+        {
+          "type": "OSM",
+          "value": "https://www.openstreetmap.org/way/1413464926"
+        },
+        {
+          "type": "DHID",
+          "value": "de:08215:1221"
+        }
+      ],
+      "has_lighting": false,
+      "has_fee": true,
+      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08215:1221/e62bf216-3c76-42f0-86cf-4d827eada896.jpg"
+    },
+    {
+      "uid": "739",
+      "external_identifiers": [
+        {
+          "type": "OSM",
+          "value": "https://www.openstreetmap.org/way/639030247"
+        },
+        {
+          "type": "DHID",
+          "value": "de:08216:1844"
+        }
+      ],
+      "has_lighting": true,
+      "has_fee": false,
+      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08216:1844/6b86b482-805b-41fe-abc5-e39a7135b414.jpg"
+    },
+    {
+      "uid": "765",
+      "park_and_ride_type": [
+        "YES"
+      ],
+      "external_identifiers": [
+        {
+          "type": "OSM",
+          "value": "https://www.openstreetmap.org/way/383071116"
+        },
+        {
+          "type": "DHID",
+          "value": "de:08215:1551"
+        }
+      ],
+      "has_lighting": false,
+      "has_fee": true,
+      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08215:1551/583edd9d-d1c1-4c84-ae93-2d2c737dbb51.jpg"
+    },
+    {
+      "uid": "864",
+      "park_and_ride_type": [
+        "YES"
+      ],
+      "external_identifiers": [
+        {
+          "type": "OSM",
+          "value": "https://www.openstreetmap.org/way/1409246833"
+        },
+        {
+          "type": "DHID",
+          "value": "de:08212:1521"
+        }
+      ],
+      "has_lighting": false,
+      "is_covered": false,
+      "has_fee": false,
+      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08212:1521/92e90108-727c-481c-9f01-02ac27bda73b.jpg"
+    },
+    {
+      "uid": "777",
+      "external_identifiers": [
+        {
+          "type": "OSM",
+          "value": "https://www.openstreetmap.org/node/1332091787"
+        },
+        {
+          "type": "DHID",
+          "value": "de:08215:1553"
+        }
+      ],
+      "has_lighting": false,
+      "is_covered": true,
+      "has_fee": false,
+      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08215:1553/62be309f-c418-4b90-b081-9821ccc1d0d4.jpg"
+    },
+    {
+      "uid": "740",
+      "description": "16 Fahrradboxen befinden sich vor den überdachten Vorderradhaltern und 54 südlich davon",
+      "park_and_ride_type": [
+        "YES"
+      ],
+      "external_identifiers": [
+        {
+          "type": "OSM",
+          "value": "https://www.openstreetmap.org/way/821241607"
+        },
+        {
+          "type": "OSM",
+          "value": "https://www.openstreetmap.org/way/821241610"
+        },
+        {
+          "type": "OSM",
+          "value": "https://www.openstreetmap.org/way/821241609"
+        },
+        {
+          "type": "OSM",
+          "value": "https://www.openstreetmap.org/way/821241608"
+        },
+        {
+          "type": "DHID",
+          "value": "de:08216:1844"
+        }
+      ],
+      "has_lighting": true,
+      "has_fee": true,
+      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08216:1844/41d7c0e3-8347-4eb9-b8e4-ba17cefe1a5c.jpg"
+    },
+    {
+      "uid": "766",
+      "external_identifiers": [
+        {
+          "type": "OSM",
+          "value": "https://www.openstreetmap.org/node/11944846353"
+        },
+        {
+          "type": "DHID",
+          "value": "de:08215:1553"
+        }
+      ],
+      "has_lighting": false,
+      "has_fee": true,
+      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08215:1553/64d9d947-caa0-4b12-a2b3-a17c4f687569.jpg"
+    }
+  ]
+}

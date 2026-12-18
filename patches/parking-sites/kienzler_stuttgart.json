@@ -107,8 +107,13 @@
         {
           "type": "DHID",
           "value": "de:08111:6115_Parent"
+        },
+        {
+          "type": "OSM",
+          "value": "https://www.openstreetmap.org/way/865637499"
         }
-      ]
+      ],
+      "has_lighting": false
     },
     {
       "uid": "unit412",
@@ -147,8 +152,13 @@
         {
           "type": "DHID",
           "value": "de:08111:6115_Parent"
+        },
+        {
+          "type": "OSM",
+          "value": "https://www.openstreetmap.org/way/865637500"
         }
-      ]
+      ],
+      "has_lighting": false
     },
     {
       "uid": "unit612",

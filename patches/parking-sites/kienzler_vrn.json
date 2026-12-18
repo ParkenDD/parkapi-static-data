@@ -1,0 +1,56 @@
+{
+  "items": [
+    {
+      "uid": "unit465",
+      "fee_description": "www.vrnradbox.de",
+      "park_and_ride_type": [
+        "YES"
+      ],
+      "external_identifiers": [
+        {
+          "type": "OSM",
+          "value": "https://www.openstreetmap.org/way/1422994486"
+        },
+        {
+          "type": "DHID",
+          "value": "de:08226:1620"
+        }
+      ],
+      "has_lighting": false,
+      "is_covered": false,
+      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08226:1620/9d361500-26ba-4d63-bb22-dd88e81af495.jpg"
+    },
+    {
+      "uid": "unit2621",
+      "park_and_ride_type": [
+        "YES"
+      ],
+      "is_covered": false
+    },
+    {
+      "uid": "unit2620",
+      "park_and_ride_type": [
+        "YES"
+      ],
+      "is_covered": false
+    },
+    {
+      "uid": "unit1665",
+      "park_and_ride_type": [
+        "YES"
+      ],
+      "external_identifiers": [
+        {
+          "type": "OSM",
+          "value": "https://www.openstreetmap.org/way/1067128152"
+        },
+        {
+          "type": "DHID",
+          "value": "de:08226:3101"
+        }
+      ],
+      "has_lighting": false,
+      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08226:3101/4c18b929-d648-4f14-aa47-654b0288e6ff.jpg"
+    }
+  ]
+}

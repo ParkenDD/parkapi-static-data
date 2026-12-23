@@ -1,0 +1,19 @@
+{
+  "items": [
+    {
+      "uid": "817",
+      "external_identifiers": [
+        {
+          "type": "OSM",
+          "value": "https://www.openstreetmap.org/node/12870112088"
+        },
+        {
+          "type": "DHID",
+          "value": "de:08235:10446"
+        }
+      ],
+      "has_fee": false,
+      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08235:10446/6a879433-7fbb-4f9c-96eb-937fc78a5c87.jpg"
+    }
+  ]
+}

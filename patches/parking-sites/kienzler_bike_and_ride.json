@@ -810,9 +810,14 @@
         {
           "type": "DHID",
           "value": "de:08119:7701"
+        },
+        {
+          "type": "OSM",
+          "value": "https://www.openstreetmap.org/way/430927710"
         }
       ],
-      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08119:7701/859eecf0-b65c-494d-a6e1-ea26d25a32b0.jpg"
+      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08119:7701/859eecf0-b65c-494d-a6e1-ea26d25a32b0.jpg",
+      "has_lighting": true
     },
     {
       "uid": "unit373",
@@ -874,9 +879,14 @@
         {
           "type": "DHID",
           "value": "de:08135:650"
+        },
+        {
+          "type": "OSM",
+          "value": "https://www.openstreetmap.org/way/1238057711"
         }
       ],
-      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08135:600/89727a0f-f6e8-482a-a3ff-0bdf9328161e.jpg"
+      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08135:600/89727a0f-f6e8-482a-a3ff-0bdf9328161e.jpg",
+      "has_lighting": false
     },
     {
       "uid": "unit414",
@@ -900,9 +910,14 @@
         {
           "type": "DHID",
           "value": "de:08135:650"
+        },
+        {
+          "type": "OSM",
+          "value": "https://www.openstreetmap.org/way/1238057711"
         }
       ],
-      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08135:600/bd7228fa-ab31-410c-9033-bff43c29c3fa.jpg"
+      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08135:600/bd7228fa-ab31-410c-9033-bff43c29c3fa.jpg",
+      "has_lighting": false
     },
     {
       "uid": "unit432",
@@ -926,9 +941,14 @@
         {
           "type": "DHID",
           "value": "de:08125:620"
+        },
+        {
+          "type": "OSM",
+          "value": "https://www.openstreetmap.org/way/1410121257"
         }
       ],
-      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08125:620/7229ad03-a619-43fb-894a-a6954acb1d5b.jpg"
+      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08125:620/7229ad03-a619-43fb-894a-a6954acb1d5b.jpg",
+      "has_lighting": true
     },
     {
       "uid": "unit470",
@@ -1066,9 +1086,14 @@
         {
           "type": "DHID",
           "value": "de:08317:16700"
+        },
+        {
+          "type": "OSM",
+          "value": "https://www.openstreetmap.org/way/1217461276"
         }
       ],
-      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08317:16700/9d5d61b6-e0c6-4949-a4d4-2cb281c5aef4.jpg"
+      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08317:16700/9d5d61b6-e0c6-4949-a4d4-2cb281c5aef4.jpg",
+      "has_lighting": true
     },
     {
       "uid": "unit562",
@@ -1186,8 +1211,15 @@
         {
           "type": "DHID",
           "value": "de:08215:1231"
+        },
+        {
+          "type": "OSM",
+          "value": "https://www.openstreetmap.org/node/4816621027"
         }
-      ]
+      ],
+      "has_lighting": false,
+      "is_covered": true,
+      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08215:1231/1ee8c868-095e-49e3-8530-3b826596f2fa.jpg"
     },
     {
       "uid": "unit629",
@@ -1226,9 +1258,15 @@
         {
           "type": "DHID",
           "value": "de:08317:18620"
+        },
+        {
+          "type": "OSM",
+          "value": "https://www.openstreetmap.org/way/1284645642"
         }
       ],
-      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08317:18620/f52387cc-7d03-4484-9544-d1bf99f2d1c2.jpg"
+      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08317:18620/f52387cc-7d03-4484-9544-d1bf99f2d1c2.jpg",
+      "has_lighting": true,
+      "is_covered": true
     },
     {
       "uid": "unit71",
@@ -1250,9 +1288,15 @@
         {
           "type": "DHID",
           "value": "de:08336:6678"
+        },
+        {
+          "type": "OSM",
+          "value": "https://www.openstreetmap.org/way/1414941637"
         }
       ],
-      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08336:6678/3c946c29-b75d-48aa-ab40-e82d59a0e513.jpg"
+      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08336:6678/3c946c29-b75d-48aa-ab40-e82d59a0e513.jpg",
+      "has_lighting": false,
+      "is_covered": true
     },
     {
       "uid": "unit72",
@@ -1276,9 +1320,15 @@
         {
           "type": "DHID",
           "value": "de:08336:6678"
+        },
+        {
+          "type": "OSM",
+          "value": "https://www.openstreetmap.org/way/1414941640"
         }
       ],
-      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08336:6678/01aca9e0-604f-4fa0-aa3f-f7d40ea1d17a.jpg"
+      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08336:6678/01aca9e0-604f-4fa0-aa3f-f7d40ea1d17a.jpg",
+      "has_lighting": false,
+      "is_covered": true
     },
     {
       "uid": "unit8",
@@ -1302,9 +1352,15 @@
         {
           "type": "DHID",
           "value": "de:08336:6604"
+        },
+        {
+          "type": "OSM",
+          "value": "https://www.openstreetmap.org/way/1415416257"
         }
       ],
-      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08336:6604/ba8e17a3-ee74-49ca-b761-370b279c5d1c.jpg"
+      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08336:6604/ba8e17a3-ee74-49ca-b761-370b279c5d1c.jpg",
+      "has_lighting": false,
+      "is_covered": true
     },
     {
       "uid": "unit89",
@@ -1328,9 +1384,14 @@
         {
           "type": "DHID",
           "value": "de:08212:1201"
+        },
+        {
+          "type": "OSM",
+          "value": "https://www.openstreetmap.org/way/543289295"
         }
       ],
-      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08212:1201/90893659-da25-455f-af9a-337285d39bbc.jpg"
+      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08212:1201/90893659-da25-455f-af9a-337285d39bbc.jpg",
+      "has_lighting": true
     },
     {
       "uid": "unit9",
@@ -1354,9 +1415,15 @@
         {
           "type": "DHID",
           "value": "de:08336:6605"
+        },
+        {
+          "type": "OSM",
+          "value": "https://www.openstreetmap.org/way/1416779444"
         }
       ],
-      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08336:6605/a7cd85ed-e151-4f5b-b787-9ee6f3fd205e.jpg"
+      "has_lighting": false,
+      "is_covered": true,
+      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08336:6605/37f84f4c-4d77-4e56-a180-d6dd3d77bf9c.jpg"
     },
     {
       "uid": "unit92",
@@ -1380,9 +1447,15 @@
         {
           "type": "DHID",
           "value": "de:08336:6605"
+        },
+        {
+          "type": "OSM",
+          "value": "https://www.openstreetmap.org/way/1416779447"
         }
       ],
-      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08336:6605/37f84f4c-4d77-4e56-a180-d6dd3d77bf9c.jpg"
+      "photo_url": "https://mobidata-bw.de/bfrk/haltestelle/bilder/de:08336:6605/a7cd85ed-e151-4f5b-b787-9ee6f3fd205e.jpg",
+      "has_lighting": false,
+      "is_covered": true
     }
   ]
 }
